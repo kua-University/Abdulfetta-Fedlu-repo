@@ -34,3 +34,11 @@ Set up ESLint with style rules and found 11 errors in the sample code. Fixed the
 | `eslint.config.mjs` | ESLint rules used |
 | `package.json` | Project details and dependencies |
 | `package-lock.json` | Exact installed package versions |
+
+## Assignment 3: Agile Sprint Planning
+
+All files are in [`Assignment_3/`](Assignment_3/).
+
+- **Sprint plan:** 7 user stories prioritized with MoSCoW, broken into tasks with story points and assignments ([`sprint.md`](Assignment_3/sprint.md)).
+- **Task board:** [Trello board](https://trello.com/b/u3TXaJos/e-commerce-sprint-1) with Backlog, To Do, In Progress and Done columns.
+- **Review and retrospective:** challenges, what went well, improvements and action items (in `sprint.md`).
