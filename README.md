@@ -9,7 +9,7 @@ All files are in [`Assignment_2/`](Assignment_2/).
 
 ### Project Plan
 
-Project definition, requirements and SDLC plan for a Library Management System: [`project.md`](sdlc-lab/project.md).
+Project definition, requirements and SDLC plan for a Library Management System.
 
 ### UML Diagrams
 
